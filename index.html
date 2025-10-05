@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en"><!-- Autopilot enhancement deployment Sun Sep 29 03:44:22 PDT 2025 -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thomson Reuters Marketing AI - Professional Services Marketing Platform</title>
+    <link rel="stylesheet" href="css/styles.css?v=34">
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="app">
+
+        <!-- Main Content -->
+        <main class="main-content home-mode">
+            <!-- Home Screen (Initial State) -->
+            <div class="home-screen" id="home-screen">
+                <!-- Role Selector -->
+                <div class="page-role-selector">
+                    <div class="role-selector">
+                        <button class="role-btn avatar-only" id="role-selector-btn">
+                            <div class="role-avatar" data-role="alex">
+                                <div class="avatar-illustration alex-avatar"></div>
+                            </div>
+                        </button>
+                        <div class="role-dropdown" id="role-dropdown">
+                            <div class="role-option" data-role="alex">
+                                <div class="role-avatar">
+                                    <div class="avatar-illustration alex-avatar"></div>
+                                </div>
+                                <div class="role-details">
+                                    <span class="role-name">Alex</span>
+                                    <span class="role-title">Regional Marketing Manager</span>
+                                </div>
+                            </div>
+                            <div class="role-option" data-role="maya">
+                                <div class="role-avatar">
+                                    <div class="avatar-illustration maya-avatar"></div>
+                                </div>
+                                <div class="role-details">
+                                    <span class="role-name">Maya</span>
+                                    <span class="role-title">Vertical Marketing Lead</span>
+                                </div>
+                            </div>
+                            <div class="role-option" data-role="sam">
+                                <div class="role-avatar">
+                                    <div class="avatar-illustration sam-avatar"></div>
+                                </div>
+                                <div class="role-details">
+                                    <span class="role-name">Sam</span>
+                                    <span class="role-title">Campaign Manager</span>
+                                </div>
+                            </div>
+                            <div class="role-option" data-role="jordan">
+                                <div class="role-avatar">
+                                    <div class="avatar-illustration jordan-avatar"></div>
+                                </div>
+                                <div class="role-details">
+                                    <span class="role-name">Jordan</span>
+                                    <span class="role-title">Marketing Strategist</span>
+                                </div>
+                            </div>
+                            <div class="role-option" data-role="riley">
+                                <div class="role-avatar">
+                                    <div class="avatar-illustration riley-avatar"></div>
+                                </div>
+                                <div class="role-details">
+                                    <span class="role-name">Riley</span>
+                                    <span class="role-title">Brand Compliance Officer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Geographic Strategy Selector (Top Left) -->
+                <div class="top-geographic-selector">
+                    <div class="geographic-dropdown-single">
+                        <select id="geographic-dropdown" class="geographic-dropdown-compact">
+                            <option value="">🌍 Select Market</option>
+                            <optgroup label="🌎 Americas">
+                                <option value="americas-united-states">🇺🇸 United States</option>
+                                <option value="americas-canada">🇨🇦 Canada</option>
+                                <option value="americas-brazil">🇧🇷 Brazil</option>
+                                <option value="americas-latin-america">🌎 Latin America (Regional)</option>
+                            </optgroup>
+                            <optgroup label="🌍 EMEA">
+                                <option value="emea-united-kingdom">🇬🇧 United Kingdom</option>
+                                <option value="emea-europe">🇪🇺 Europe</option>
+                                <option value="emea-middle-east">🕌 Middle East</option>
+                                <option value="emea-africa">🌍 Africa</option>
+                            </optgroup>
+                            <optgroup label="🌏 APAC">
+                                <option value="apac-asia-pacific">🌏 Asia-Pacific Region</option>
+                                <option value="apac-australia">🇦🇺 Australia</option>
+                                <option value="apac-japan">🇯🇵 Japan</option>
+                                <option value="apac-singapore">🇸🇬 Singapore</option>
+                                <option value="apac-india">🇮🇳 India</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Left Sidebar Navigation for Home -->
+                <div class="sidebar-nav">
+                    <div class="nav-section">
+                        <div class="nav-item active">
+                            <i class="fas fa-home"></i>
+                            <span>Home</span>
+                        </div>
+                        <div class="nav-item" id="sidebar-campaigns-btn">
+                            <i class="fas fa-bullhorn"></i>
+                            <span>Campaigns</span>
+                        </div>
+                        <div class="nav-item" id="sidebar-autopilot-btn">
+                            <i class="fas fa-robot"></i>
+                            <span>Autopilot</span>
+                        </div>
+                        <div class="nav-item" id="sidebar-knowledge-btn">
+                            <i class="fas fa-book"></i>
+                            <span>Knowledge Base</span>
+                        </div>
+                        <div class="nav-item" id="sidebar-history-btn-home">
+                            <i class="fas fa-history"></i>
+                            <span>History</span>
+                        </div>
+                    </div>
+
+                    <div class="agent-status-sidebar">
+                        <div class="status-header">
+                            <i class="fas fa-robot"></i>
+                            <span>Specialist Agents</span>
+                        </div>
+                        <div class="agent-indicators">
+                            <div class="agent-indicator">
+                                <div class="status-indicator idle"></div>
+                                <span>Research Agent</span>
+                            </div>
+                            <div class="agent-indicator">
+                                <div class="status-indicator idle"></div>
+                                <span>Creative Agent</span>
+                            </div>
+                            <div class="agent-indicator">
+                                <div class="status-indicator idle"></div>
+                                <span>Performance Agent</span>
+                            </div>
+                            <div class="agent-indicator">
+                                <div class="status-indicator idle"></div>
+                                <span>Audience Agent</span>
+                            </div>
+                            <div class="agent-indicator">
+                                <div class="status-indicator idle"></div>
+                                <span>Journey Agent</span>
+                            </div>
+                            <div class="agent-indicator">
+                                <div class="status-indicator idle"></div>
+                                <span>Historical Agent</span>
+                            </div>
+                            <div class="agent-indicator">
+                                <div class="status-indicator idle"></div>
+                                <span>Personalization Agent</span>
+                            </div>
+                            <div class="agent-indicator">
+                                <div class="status-indicator idle"></div>
+                                <span>Analytics Agent</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Home Content -->
+                <div class="home-container">
+                    <!-- Central Chat Entry -->
+                    <div class="chat-entry-section">
+                        <div class="chat-entry-header" id="chat-entry-header">
+                            <!-- Default Header (Hidden) -->
+                            <div class="header-content default-header" style="display: none;">
+                                <h1>Thomson Reuters Marketing AI</h1>
+                                <p class="tagline">Professional Services Marketing Intelligence. Powered by AI.</p>
+                            </div>
+
+                            <!-- Alex's Header (Default) -->
+                            <div class="header-content role-header alex-header">
+                                <h1>Hey Alex! Ready to dominate your region? 🌍</h1>
+                                <p class="tagline">Execute localized campaigns that resonate with regional markets and drive geographic growth.</p>
+                            </div>
+
+                            <!-- Maya's Header -->
+                            <div class="header-content role-header maya-header" style="display: none;">
+                                <h1>Hi Maya! Let's capture your vertical 🎯</h1>
+                                <p class="tagline">Build industry-specific strategies that speak directly to your sector's unique needs.</p>
+                            </div>
+
+                            <!-- Sam's Header -->
+                            <div class="header-content role-header sam-header" style="display: none;">
+                                <h1>Hey Sam! Time to execute campaigns ⚡</h1>
+                                <p class="tagline">Streamline campaign delivery with optimized templates and performance tracking.</p>
+                            </div>
+
+                            <!-- Jordan's Header -->
+                            <div class="header-content role-header jordan-header" style="display: none;">
+                                <h1>Hi Jordan! Let's build your strategy 📊</h1>
+                                <p class="tagline">Develop data-driven marketing strategies that align with long-term business objectives.</p>
+                            </div>
+
+                            <!-- Riley's Header -->
+                            <div class="header-content role-header riley-header" style="display: none;">
+                                <h1>Hey Riley! Ensuring brand excellence 🛡️</h1>
+                                <p class="tagline">Maintain brand standards and regulatory compliance across all marketing initiatives.</p>
+                            </div>
+                        </div>
+
+                        <div class="main-chat-input">
+                            <div class="chatgpt-input-container">
+                                <div class="input-content">
+                                    <button class="attach-btn" id="attach-files" title="Attach files">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66L9.64 16.2a2 2 0 0 1-2.83-2.83l8.49-8.48"/>
+                                        </svg>
+                                    </button>
+                                    <div class="input-wrapper">
+                                        <textarea
+                                            id="main-input"
+                                            placeholder="Message Thomson Reuters Marketing AI..."
+                                            rows="1"
+                                            autocomplete="off"
+                                        ></textarea>
+                                    </div>
+                                    <button class="send-btn" id="main-send" disabled>
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                            <path d="M7 11L12 6L17 11M12 18V7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <input type="file" id="file-input" multiple accept=".pdf,.doc,.docx,.txt,.csv,.xlsx,.jpg,.jpeg,.png,.gif" style="display: none;">
+                            </div>
+                        </div>
+
+                        <!-- Example Suggestions -->
+                        <div class="example-suggestions" id="example-suggestions">
+                            <!-- Default Examples Grid (Hidden) -->
+                            <div class="examples-grid default-examples" style="display: none;">
+                                <!-- Default suggestions shown when no role is selected -->
+                                <!-- First Row - Scrolling Left -->
+                                <div class="examples-row">
+                                    <div class="example-card" data-prompt="Create a strategic campaign brief for Legal vertical targeting law firms">
+                                        <div class="example-icon">⚖️</div>
+                                        <div class="example-text">Create a strategic campaign brief for Legal vertical targeting law firms</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Develop a Tax professional content strategy for Q4 marketing push">
+                                        <div class="example-icon">💰</div>
+                                        <div class="example-text">Develop a Tax professional content strategy for Q4 marketing push</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Analyze Risk management market trends and create positioning document">
+                                        <div class="example-icon">🛡️</div>
+                                        <div class="example-text">Analyze Risk management market trends and create positioning document</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Build Corporate vertical customer acquisition campaigns">
+                                        <div class="example-icon">🏢</div>
+                                        <div class="example-text">Build Corporate vertical customer acquisition campaigns</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create Financial Services thought leadership content series">
+                                        <div class="example-icon">🏦</div>
+                                        <div class="example-text">Create Financial Services thought leadership content series</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Design regional campaign strategy for Americas market expansion">
+                                        <div class="example-icon">🌎</div>
+                                        <div class="example-text">Design regional campaign strategy for Americas market expansion</div>
+                                    </div>
+                                </div>
+                                <!-- Second Row - Scrolling Right -->
+                                <div class="examples-row reverse">
+                                    <div class="example-card" data-prompt="Extract budget allocation insights from quarterly performance reports">
+                                        <div class="example-icon">📊</div>
+                                        <div class="example-text">Extract budget allocation insights from quarterly performance reports</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Analyze competitor marketing strategies in the EMEA Legal market">
+                                        <div class="example-icon">🔍</div>
+                                        <div class="example-text">Analyze competitor marketing strategies in the EMEA Legal market</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Build audience segmentation for Tax vertical email campaigns">
+                                        <div class="example-icon">📧</div>
+                                        <div class="example-text">Build audience segmentation for Tax vertical email campaigns</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Optimize LinkedIn advertising for Risk management professionals">
+                                        <div class="example-icon">💼</div>
+                                        <div class="example-text">Optimize LinkedIn advertising for Risk management professionals</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create compliance-focused brand guidelines for global campaigns">
+                                        <div class="example-icon">✅</div>
+                                        <div class="example-text">Create compliance-focused brand guidelines for global campaigns</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Develop ABM strategy for Fortune 500 Corporate accounts">
+                                        <div class="example-icon">🎯</div>
+                                        <div class="example-text">Develop ABM strategy for Fortune 500 Corporate accounts</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Alex's Regional Manager Examples (Default) -->
+                            <div class="examples-grid role-examples alex-examples">
+                                <div class="examples-row">
+                                    <div class="example-card" data-prompt="Create Americas regional campaign targeting US Legal market">
+                                        <div class="example-icon">🌎</div>
+                                        <div class="example-text">Create Americas regional campaign targeting US Legal market</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Localize global Tax campaign for Canadian market">
+                                        <div class="example-icon">🇨🇦</div>
+                                        <div class="example-text">Localize global Tax campaign for Canadian market</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Develop EMEA-specific Risk management content strategy">
+                                        <div class="example-icon">🌍</div>
+                                        <div class="example-text">Develop EMEA-specific Risk management content strategy</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Analyze APAC market performance for Corporate vertical">
+                                        <div class="example-icon">🌏</div>
+                                        <div class="example-text">Analyze APAC market performance for Corporate vertical</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create bilingual campaign for Latin America Financial Services">
+                                        <div class="example-icon">🌎</div>
+                                        <div class="example-text">Create bilingual campaign for Latin America Financial Services</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Build regional partner marketing strategy for Asia-Pacific">
+                                        <div class="example-icon">🤝</div>
+                                        <div class="example-text">Build regional partner marketing strategy for Asia-Pacific</div>
+                                    </div>
+                                </div>
+                                <div class="examples-row reverse">
+                                    <div class="example-card" data-prompt="Compare regional campaign performance across Americas markets">
+                                        <div class="example-icon">📊</div>
+                                        <div class="example-text">Compare regional campaign performance across Americas markets</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Design culturally adapted campaigns for Middle East and Africa">
+                                        <div class="example-icon">🕌</div>
+                                        <div class="example-text">Design culturally adapted campaigns for Middle East and Africa</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create regional competitive analysis for European Legal market">
+                                        <div class="example-icon">🔍</div>
+                                        <div class="example-text">Create regional competitive analysis for European Legal market</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Build market entry strategy for Singapore Financial Services">
+                                        <div class="example-icon">🚀</div>
+                                        <div class="example-text">Build market entry strategy for Singapore Financial Services</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Develop region-specific pricing strategies for global markets">
+                                        <div class="example-icon">💰</div>
+                                        <div class="example-text">Develop region-specific pricing strategies for global markets</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create regional customer success stories and case studies">
+                                        <div class="example-icon">🏆</div>
+                                        <div class="example-text">Create regional customer success stories and case studies</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Maya's Vertical Lead Examples -->
+                            <div class="examples-grid role-examples maya-examples" style="display: none;">
+                                <div class="examples-row">
+                                    <div class="example-card" data-prompt="Build Legal vertical persona-driven content strategy">
+                                        <div class="example-icon">⚖️</div>
+                                        <div class="example-text">Build Legal vertical persona-driven content strategy</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create Tax professional buyer journey mapping">
+                                        <div class="example-icon">💰</div>
+                                        <div class="example-text">Create Tax professional buyer journey mapping</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Develop Risk management thought leadership series">
+                                        <div class="example-icon">🛡️</div>
+                                        <div class="example-text">Develop Risk management thought leadership series</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Design Financial Services vertical competitive positioning">
+                                        <div class="example-icon">🏦</div>
+                                        <div class="example-text">Design Financial Services vertical competitive positioning</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Analyze Corporate vertical market trends and opportunities">
+                                        <div class="example-icon">🏢</div>
+                                        <div class="example-text">Analyze Corporate vertical market trends and opportunities</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create industry-specific lead generation campaigns">
+                                        <div class="example-icon">🎯</div>
+                                        <div class="example-text">Create industry-specific lead generation campaigns</div>
+                                    </div>
+                                </div>
+                                <div class="examples-row reverse">
+                                    <div class="example-card" data-prompt="Build vertical-focused social media strategies">
+                                        <div class="example-icon">📱</div>
+                                        <div class="example-text">Build vertical-focused social media strategies</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create Tax vertical webinar series and event marketing">
+                                        <div class="example-icon">🎙️</div>
+                                        <div class="example-text">Create Tax vertical webinar series and event marketing</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Develop Legal industry partnership and co-marketing programs">
+                                        <div class="example-icon">🤝</div>
+                                        <div class="example-text">Develop Legal industry partnership and co-marketing programs</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Build Corporate vertical customer journey mapping">
+                                        <div class="example-icon">🗺️</div>
+                                        <div class="example-text">Build Corporate vertical customer journey mapping</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create Government vertical partnership and co-marketing programs">
+                                        <div class="example-icon">🏛️</div>
+                                        <div class="example-text">Create Government vertical partnership and co-marketing programs</div>
+                                    </div>
+                                </div>
+                                <div class="examples-row">
+                                    <div class="example-card" data-prompt="Analyze vertical market trends and competitive positioning">
+                                        <div class="example-icon">📈</div>
+                                        <div class="example-text">Analyze vertical market trends and competitive positioning</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Design industry-specific thought leadership content series">
+                                        <div class="example-icon">💡</div>
+                                        <div class="example-text">Design industry-specific thought leadership content series</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Build vertical-focused digital advertising strategies">
+                                        <div class="example-icon">🎯</div>
+                                        <div class="example-text">Build vertical-focused digital advertising strategies</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create sector-specific lead qualification and scoring models">
+                                        <div class="example-icon">⚖️</div>
+                                        <div class="example-text">Create sector-specific lead qualification and scoring models</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Develop vertical market penetration and expansion strategies">
+                                        <div class="example-icon">🌟</div>
+                                        <div class="example-text">Develop vertical market penetration and expansion strategies</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Design industry vertical customer advocacy programs">
+                                        <div class="example-icon">🏆</div>
+                                        <div class="example-text">Design industry vertical customer advocacy programs</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Sam's Campaign Manager Examples -->
+                            <div class="examples-grid role-examples sam-examples" style="display: none;">
+                                <div class="examples-row">
+                                    <div class="example-card" data-prompt="Extract performance data from multi-channel campaigns">
+                                        <div class="example-icon">📊</div>
+                                        <div class="example-text">Extract performance data from multi-channel campaigns</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Fill campaign templates for Legal vertical Q4 launch">
+                                        <div class="example-icon">📋</div>
+                                        <div class="example-text">Fill campaign templates for Legal vertical Q4 launch</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Optimize LinkedIn campaign performance for Tax professionals">
+                                        <div class="example-icon">⚡</div>
+                                        <div class="example-text">Optimize LinkedIn campaign performance for Tax professionals</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Analyze email campaign metrics and create improvement plan">
+                                        <div class="example-icon">📧</div>
+                                        <div class="example-text">Analyze email campaign metrics and create improvement plan</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Auto-populate campaign brief from uploaded strategy document">
+                                        <div class="example-icon">📄</div>
+                                        <div class="example-text">Auto-populate campaign brief from uploaded strategy document</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Extract budget allocation from financial planning spreadsheet">
+                                        <div class="example-icon">💰</div>
+                                        <div class="example-text">Extract budget allocation from financial planning spreadsheet</div>
+                                    </div>
+                                </div>
+                                <div class="examples-row reverse">
+                                    <div class="example-card" data-prompt="Build A/B testing strategy for Risk management campaigns">
+                                        <div class="example-icon">🧪</div>
+                                        <div class="example-text">Build A/B testing strategy for Risk management campaigns</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create campaign performance dashboards and reporting">
+                                        <div class="example-icon">📈</div>
+                                        <div class="example-text">Create campaign performance dashboards and reporting</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Optimize content delivery timing for Corporate audiences">
+                                        <div class="example-icon">⏰</div>
+                                        <div class="example-text">Optimize content delivery timing for Corporate audiences</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Build automated nurture sequences for Financial Services leads">
+                                        <div class="example-icon">🔄</div>
+                                        <div class="example-text">Build automated nurture sequences for Financial Services leads</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create campaign asset library and version control system">
+                                        <div class="example-icon">📁</div>
+                                        <div class="example-text">Create campaign asset library and version control system</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Analyze competitor campaign strategies and tactics">
+                                        <div class="example-icon">🔍</div>
+                                        <div class="example-text">Analyze competitor campaign strategies and tactics</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Jordan's Marketing Strategist Examples -->
+                            <div class="examples-grid role-examples jordan-examples" style="display: none;">
+                                <div class="examples-row">
+                                    <div class="example-card" data-prompt="Develop comprehensive market entry strategy for Legal vertical">
+                                        <div class="example-icon">🚀</div>
+                                        <div class="example-text">Develop comprehensive market entry strategy for Legal vertical</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create annual strategic marketing plan for Tax vertical">
+                                        <div class="example-icon">📋</div>
+                                        <div class="example-text">Create annual strategic marketing plan for Tax vertical</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Analyze competitive landscape and positioning opportunities">
+                                        <div class="example-icon">🎯</div>
+                                        <div class="example-text">Analyze competitive landscape and positioning opportunities</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Build long-term brand strategy for Risk management market">
+                                        <div class="example-icon">🛡️</div>
+                                        <div class="example-text">Build long-term brand strategy for Risk management market</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Research and analyze emerging trends in Financial Services">
+                                        <div class="example-icon">📊</div>
+                                        <div class="example-text">Research and analyze emerging trends in Financial Services</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Develop strategic partnerships and alliance opportunities">
+                                        <div class="example-icon">🤝</div>
+                                        <div class="example-text">Develop strategic partnerships and alliance opportunities</div>
+                                    </div>
+                                </div>
+                                <div class="examples-row reverse">
+                                    <div class="example-card" data-prompt="Create market segmentation and persona development strategy">
+                                        <div class="example-icon">👥</div>
+                                        <div class="example-text">Create market segmentation and persona development strategy</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Build strategic framework for global market expansion">
+                                        <div class="example-icon">🌍</div>
+                                        <div class="example-text">Build strategic framework for global market expansion</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Analyze market research data and create insights report">
+                                        <div class="example-icon">🔍</div>
+                                        <div class="example-text">Analyze market research data and create insights report</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Develop strategic pricing models for Corporate solutions">
+                                        <div class="example-icon">💰</div>
+                                        <div class="example-text">Develop strategic pricing models for Corporate solutions</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create long-term customer acquisition and retention strategy">
+                                        <div class="example-icon">🏆</div>
+                                        <div class="example-text">Create long-term customer acquisition and retention strategy</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Build strategic innovation roadmap for marketing technology">
+                                        <div class="example-icon">⚡</div>
+                                        <div class="example-text">Build strategic innovation roadmap for marketing technology</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Riley's Brand Compliance Examples -->
+                            <div class="examples-grid role-examples riley-examples" style="display: none;">
+                                <div class="examples-row">
+                                    <div class="example-card" data-prompt="Review Legal campaign assets for brand compliance">
+                                        <div class="example-icon">✅</div>
+                                        <div class="example-text">Review Legal campaign assets for brand compliance</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create brand guidelines for Tax vertical marketing materials">
+                                        <div class="example-icon">📖</div>
+                                        <div class="example-text">Create brand guidelines for Tax vertical marketing materials</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Analyze uploaded campaign for regulatory compliance issues">
+                                        <div class="example-icon">🔍</div>
+                                        <div class="example-text">Analyze uploaded campaign for regulatory compliance issues</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Build compliance checklist for Risk management campaigns">
+                                        <div class="example-icon">📋</div>
+                                        <div class="example-text">Build compliance checklist for Risk management campaigns</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Review global campaign materials for brand consistency">
+                                        <div class="example-icon">🌍</div>
+                                        <div class="example-text">Review global campaign materials for brand consistency</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create approval workflow for Corporate marketing assets">
+                                        <div class="example-icon">🔄</div>
+                                        <div class="example-text">Create approval workflow for Corporate marketing assets</div>
+                                    </div>
+                                </div>
+                                <div class="examples-row reverse">
+                                    <div class="example-card" data-prompt="Audit Financial Services campaigns for regulatory adherence">
+                                        <div class="example-icon">🏦</div>
+                                        <div class="example-text">Audit Financial Services campaigns for regulatory adherence</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Build brand compliance training materials and resources">
+                                        <div class="example-icon">🎓</div>
+                                        <div class="example-text">Build brand compliance training materials and resources</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Create regional compliance guidelines for global campaigns">
+                                        <div class="example-icon">📍</div>
+                                        <div class="example-text">Create regional compliance guidelines for global campaigns</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Analyze brand usage violations and create prevention strategy">
+                                        <div class="example-icon">⚠️</div>
+                                        <div class="example-text">Analyze brand usage violations and create prevention strategy</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Review partner and vendor marketing materials for compliance">
+                                        <div class="example-icon">🤝</div>
+                                        <div class="example-text">Review partner and vendor marketing materials for compliance</div>
+                                    </div>
+                                    <div class="example-card" data-prompt="Build automated compliance checking tools and workflows">
+                                        <div class="example-icon">🔧</div>
+                                        <div class="example-text">Build automated compliance checking tools and workflows</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Persona-Specific Landing Pages -->
+
+                        <!-- Alex's Regional Marketing Manager Landing Page -->
+                        <div class="persona-landing-page alex-landing">
+
+
+                            <!-- Quick Actions Grid -->
+                            <div class="quick-actions-section">
+                                <h3>QUICK ACTIONS FOR YOUR REGION</h3>
+                                <div class="quick-actions-grid">
+                                    <div class="action-card featured">
+                                        <div class="action-icon">📋</div>
+                                        <h4>Regional Strategy</h4>
+                                        <p>Create comprehensive strategy for your market</p>
+                                    </div>
+                                    <div class="action-card">
+                                        <div class="action-icon">🌐</div>
+                                        <h4>Localize Global Campaign</h4>
+                                        <p>Adapt global campaigns for local markets</p>
+                                    </div>
+                                    <div class="action-card premium">
+                                        <div class="action-icon">📊</div>
+                                        <h4>Regional Performance</h4>
+                                        <p>Advanced analytics by region</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Recent Campaigns -->
+                            <div class="campaigns-section">
+                                <h3>RECENT REGIONAL CAMPAIGNS</h3>
+                                <div class="campaigns-list">
+                                    <div class="campaign-item">
+                                        <strong>Q4 Americas Push</strong>
+                                        <span class="status-badge completed">Completed</span>
+                                        <p>142% ROAS across US & Canada markets</p>
+                                    </div>
+                                    <div class="campaign-item">
+                                        <strong>LATAM Expansion</strong>
+                                        <span class="status-badge active">Active</span>
+                                        <p>Market entry campaign for Brazil & Mexico</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Templates -->
+                            <div class="templates-section">
+                                <h3>REGIONAL TEMPLATES</h3>
+                                <ul class="templates-list">
+                                    <li>🌎 Americas Market Entry Template</li>
+                                    <li>🌍 EMEA Localization Template</li>
+                                    <li>🌏 APAC Cultural Adaptation Template</li>
+                                    <li>📊 Regional Performance Dashboard</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Maya's Vertical Marketing Lead Landing Page -->
+                        <div class="persona-landing-page maya-landing" style="display: none;">
+
+                            <!-- Vertical Selection Widget -->
+                            <div class="vertical-selection-widget">
+                                <h3>SELECT YOUR INDUSTRY VERTICAL</h3>
+                                <div class="vertical-cards-grid">
+                                    <div class="vertical-card-mini" data-vertical="legal">
+                                        <div class="vertical-icon-mini">⚖️</div>
+                                        <h4>Legal</h4>
+                                        <p>Law firms<br>Legal depts</p>
+                                    </div>
+                                    <div class="vertical-card-mini" data-vertical="tax">
+                                        <div class="vertical-icon-mini">💰</div>
+                                        <h4>Tax</h4>
+                                        <p>Tax pros<br>Accounting</p>
+                                    </div>
+                                    <div class="vertical-card-mini" data-vertical="risk">
+                                        <div class="vertical-icon-mini">🛡️</div>
+                                        <h4>Risk</h4>
+                                        <p>Risk mgmt<br>Compliance</p>
+                                    </div>
+                                    <div class="vertical-card-mini" data-vertical="corporate">
+                                        <div class="vertical-icon-mini">🏢</div>
+                                        <h4>Corporate</h4>
+                                        <p>Corp pros<br>Finance</p>
+                                    </div>
+                                    <div class="vertical-card-mini" data-vertical="financial">
+                                        <div class="vertical-icon-mini">🏦</div>
+                                        <h4>Financial Services</h4>
+                                        <p>Banks<br>Investment</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Quick Actions -->
+                            <div class="quick-actions-section">
+                                <h3>VERTICAL QUICK ACTIONS</h3>
+                                <div class="quick-actions-grid">
+                                    <div class="action-card premium">
+                                        <div class="action-icon">📋</div>
+                                        <h4>Vertical Campaign</h4>
+                                        <p>Industry-focused campaign brief with specialized targeting</p>
+                                    </div>
+                                    <div class="action-card featured">
+                                        <div class="action-icon">👥</div>
+                                        <h4>Build Personas</h4>
+                                        <p>Professional buyer personas for your vertical</p>
+                                    </div>
+                                    <div class="action-card">
+                                        <div class="action-icon">📄</div>
+                                        <h4>Thought Leadership</h4>
+                                        <p>White papers & expert content creation</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Performance Section -->
+                            <div class="performance-section">
+                                <h3>VERTICAL PERFORMANCE (Last 30 Days)</h3>
+                                <div class="performance-metrics">
+                                    <div class="metric-card">
+                                        <h4>Legal Vertical</h4>
+                                        <div class="metric-value">+15% engagement</div>
+                                        <div class="metric-trend up">↗ +2.3% vs prev month</div>
+                                    </div>
+                                    <div class="metric-card">
+                                        <h4>Tax & Accounting</h4>
+                                        <div class="metric-value">+23% conversion</div>
+                                        <div class="metric-trend up">↗ +5.1% vs prev month</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Templates -->
+                            <div class="templates-section">
+                                <h3>INDUSTRY TEMPLATES</h3>
+                                <ul class="templates-list">
+                                    <li>⚖️ Legal Services Campaign Template</li>
+                                    <li>💰 Tax Professional Outreach Template</li>
+                                    <li>🛡️ Risk Management Content Template</li>
+                                    <li>🏢 Corporate Decision-Maker Template</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Sam's Campaign Manager Landing Page -->
+                        <div class="persona-landing-page sam-landing" style="display: none;">
+
+                            <!-- Campaign Builder Widget -->
+                            <div class="campaign-builder-widget">
+                                <h3>CAMPAIGN BUILDER</h3>
+                                <div class="tier-selection">
+                                    <h4>SELECT CAMPAIGN TIER</h4>
+                                    <div class="tier-options">
+                                        <label class="tier-option">
+                                            <input type="radio" name="tier" value="tier1">
+                                            <span class="tier-content">
+                                                <strong>○ Tier 1 - Strategic</strong><br>
+                                                Full strategic brief, multi-channel, long-term
+                                            </span>
+                                        </label>
+                                        <label class="tier-option selected">
+                                            <input type="radio" name="tier" value="tier2" checked>
+                                            <span class="tier-content">
+                                                <strong>● Tier 2 - Growth</strong> (Most Popular)<br>
+                                                Growth-focused, lead generation, performance
+                                            </span>
+                                        </label>
+                                        <label class="tier-option">
+                                            <input type="radio" name="tier" value="tier3">
+                                            <span class="tier-content">
+                                                <strong>○ Tier 3 - Maintain</strong><br>
+                                                Retention, efficiency, tactical execution
+                                            </span>
+                                        </label>
+                                    </div>
+                                    <div class="tier-actions">
+                                        <button class="cta-button">Start Campaign Brief</button>
+                                        <button class="secondary-button">Help Me Choose</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Quick Actions -->
+                            <div class="quick-actions-section">
+                                <h3>QUICK ACTIONS</h3>
+                                <div class="quick-actions-grid">
+                                    <div class="action-card">
+                                        <div class="action-icon">📄</div>
+                                        <h4>Fill Template</h4>
+                                        <p>Auto-populate campaign templates from uploads</p>
+                                    </div>
+                                    <div class="action-card premium">
+                                        <div class="action-icon">💰</div>
+                                        <h4>Extract Budget</h4>
+                                        <p>AI-powered financial data extraction</p>
+                                    </div>
+                                    <div class="action-card featured">
+                                        <div class="action-icon">📈</div>
+                                        <h4>Optimize Campaign</h4>
+                                        <p>Real-time performance optimization</p>
+                                    </div>
+                                    <div class="action-card">
+                                        <div class="action-icon">📋</div>
+                                        <h4>Analyze Upload</h4>
+                                        <p>Intelligent document analysis</p>
+                                    </div>
+                                    <div class="action-card">
+                                        <div class="action-icon">✅</div>
+                                        <h4>Brand Compliance</h4>
+                                        <p>Pre-launch compliance verification</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Active Campaigns -->
+                            <div class="campaigns-section">
+                                <h3>ACTIVE CAMPAIGNS</h3>
+                                <div class="campaigns-list">
+                                    <div class="campaign-item">
+                                        <strong>Q1 Legal Services Push</strong>
+                                        <span class="status-badge active">Active</span>
+                                        <p>Multi-channel campaign targeting law firms</p>
+                                    </div>
+                                    <div class="campaign-item">
+                                        <strong>Tax Season Prep</strong>
+                                        <span class="status-badge pending">Pending Review</span>
+                                        <p>Content series for tax professionals</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Recent Uploads -->
+                            <div class="uploads-section">
+                                <h3>RECENT UPLOADS</h3>
+                                <ul class="uploads-list">
+                                    <li>📄 Q4 Budget Allocation.xlsx - Processed</li>
+                                    <li>📄 Brand Guidelines 2024.pdf - Analyzed</li>
+                                    <li>🎯 Campaign Performance Data.csv - Ready</li>
+                                    <li>📊 Market Research Report.docx - In Review</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Jordan's Marketing Strategist Landing Page -->
+                        <div class="persona-landing-page jordan-landing" style="display: none;">
+
+                            <!-- Strategy Builder Widget -->
+                            <div class="strategy-builder-widget">
+                                <h3>📊 STRATEGIC BRIEF WIZARD</h3>
+                                <div class="strategy-options">
+                                    <h4>What would you like to develop?</h4>
+                                    <div class="strategy-cards">
+                                        <label class="strategy-option">
+                                            <input type="radio" name="strategy" value="market-entry">
+                                            <div class="strategy-content">
+                                                <strong>○ Market Entry Strategy</strong><br>
+                                                New market/segment penetration plan
+                                            </div>
+                                        </label>
+                                        <label class="strategy-option">
+                                            <input type="radio" name="strategy" value="competitive">
+                                            <div class="strategy-content">
+                                                <strong>○ Competitive Positioning Strategy</strong><br>
+                                                Differentiation and competitive analysis
+                                            </div>
+                                        </label>
+                                        <label class="strategy-option">
+                                            <input type="radio" name="strategy" value="annual">
+                                            <div class="strategy-content">
+                                                <strong>○ Annual Strategic Plan</strong><br>
+                                                Comprehensive yearly marketing strategy
+                                            </div>
+                                        </label>
+                                    </div>
+                                    <button class="cta-button">Start Strategy Development</button>
+                                </div>
+                            </div>
+
+                            <!-- Strategic Actions -->
+                            <div class="quick-actions-section">
+                                <h3>STRATEGIC ACTIONS</h3>
+                                <div class="quick-actions-grid">
+                                    <div class="action-card">
+                                        <div class="action-icon">📄</div>
+                                        <h4>Analyze Research</h4>
+                                        <p>Deep market research analysis</p>
+                                    </div>
+                                    <div class="action-card featured">
+                                        <div class="action-icon">🎯</div>
+                                        <h4>Competitive Intelligence</h4>
+                                        <p>Strategic positioning vs competitors</p>
+                                    </div>
+                                    <div class="action-card premium">
+                                        <div class="action-icon">📋</div>
+                                        <h4>Tier 1 Strategic Brief</h4>
+                                        <p>Comprehensive strategic campaign plan</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Strategic Initiatives -->
+                            <div class="initiatives-section">
+                                <h3>CURRENT STRATEGIC INITIATIVES</h3>
+                                <div class="initiatives-grid">
+                                    <div class="initiative-item">
+                                        <strong>Q1 Market Expansion</strong>
+                                        <span class="status-badge in-progress">In Progress</span>
+                                        <p>EMEA & APAC growth strategy implementation</p>
+                                    </div>
+                                    <div class="initiative-item">
+                                        <strong>Competitive Analysis</strong>
+                                        <span class="status-badge completed">Completed</span>
+                                        <p>Deep dive into top 3 competitors' positioning</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Strategic Insights -->
+                            <div class="insights-section">
+                                <h3>KEY INSIGHTS & OPPORTUNITIES</h3>
+                                <ul class="insights-list">
+                                    <li>🎯 Legal vertical shows 23% higher engagement with case study content</li>
+                                    <li>📊 Mid-market accounts prefer consultative approach over self-service</li>
+                                    <li>🌍 EMEA market ready for premium product positioning</li>
+                                    <li>⚡ Competitive gap identified in risk management messaging</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Riley's Brand Compliance Officer Landing Page -->
+                        <div class="persona-landing-page riley-landing" style="display: none;">
+
+                            <!-- Compliance Dashboard Widget -->
+                            <div class="compliance-dashboard-widget">
+                                <h3>COMPLIANCE DASHBOARD</h3>
+                                <div class="dashboard-header">
+                                    <h4>REVIEW QUEUE <a href="#" class="view-all">View All →</a></h4>
+                                </div>
+                                <div class="compliance-stats">
+                                    <div class="stat-item warning">⚠️ 3 Items Need Review</div>
+                                    <div class="stat-item success">✅ 12 Items Approved Today</div>
+                                    <div class="stat-item error">❌ 1 Item Non-Compliant</div>
+                                </div>
+                                <div class="latest-submissions">
+                                    <h5>Latest Submissions:</h5>
+                                    <ul>
+                                        <li>• Legal Q1 Campaign Assets - Needs Review</li>
+                                        <li>• Tax Webinar Graphics - Needs Review</li>
+                                        <li>• Corporate Email Template - Needs Review</li>
+                                    </ul>
+                                </div>
+                                <button class="cta-button">Review Queue</button>
+                            </div>
+
+                            <!-- Compliance Actions -->
+                            <div class="quick-actions-section">
+                                <h3>COMPLIANCE ACTIONS</h3>
+                                <div class="quick-actions-grid">
+                                    <div class="action-card featured">
+                                        <div class="action-icon">✅</div>
+                                        <h4>Check Campaign</h4>
+                                        <p>Real-time brand compliance verification</p>
+                                    </div>
+                                    <div class="action-card">
+                                        <div class="action-icon">📄</div>
+                                        <h4>Analyze Assets</h4>
+                                        <p>AI-powered asset compliance checking</p>
+                                    </div>
+                                    <div class="action-card premium">
+                                        <div class="action-icon">📊</div>
+                                        <h4>Compliance Report</h4>
+                                        <p>Comprehensive compliance analytics</p>
+                                    </div>
+                                    <div class="action-card">
+                                        <div class="action-icon">📖</div>
+                                        <h4>Guidelines Reference</h4>
+                                        <p>Interactive brand guidelines</p>
+                                    </div>
+                                    <div class="action-card">
+                                        <div class="action-icon">🔍</div>
+                                        <h4>Audit Trail</h4>
+                                        <p>Complete approval history tracking</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Compliance Metrics -->
+                            <div class="compliance-metrics-section">
+                                <h3>COMPLIANCE METRICS (Last 30 Days)</h3>
+                                <div class="metrics-grid">
+                                    <div class="metric-item success">✅ 94% First-Time Compliance Rate</div>
+                                    <div class="metric-item warning">⚠️ 6% Required Minor Revisions</div>
+                                    <div class="metric-item success">❌ 0% Major Violations</div>
+                                </div>
+                            </div>
+
+                            <!-- Common Issues -->
+                            <div class="issues-section">
+                                <h3>COMMON ISSUES THIS MONTH</h3>
+                                <ul class="issues-list">
+                                    <li>• Logo clearspace violations (3 instances)</li>
+                                    <li>• Unapproved accent color usage (2 instances)</li>
+                                    <li>• Typography hierarchy issues (1 instance)</li>
+                                </ul>
+                            </div>
+
+                            <!-- Recent Approvals -->
+                            <div class="approvals-section">
+                                <h3>RECENT APPROVALS</h3>
+                                <ul class="approvals-list">
+                                    <li>✅ Americas Legal Campaign - Approved (Dec 18)</li>
+                                    <li>✅ EMEA Tax Newsletter - Approved (Dec 17)</li>
+                                    <li>✅ APAC Corporate Ads - Approved (Dec 16)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                </div>
+
+                <!-- Persona Landing Pages (hidden by default) -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js?v=39"></script>
+</body>
+</html><!-- Deployment trigger Mon Sep 29 03:28:46 PDT 2025 -->
